@@ -43,3 +43,23 @@ Contact
 =======
 
 The Astronomer CLI is maintained with love by the Astronomer team. To report a bug or suggest a change, reach out to our support.
+
+## Recent Updates – 08 December 2026
+
+### PostgreSQL Configuration & Troubleshooting
+
+- Resolved PostgreSQL password authentication issue.
+- Updated PostgreSQL credentials in Apache Airflow connection (`postgres_default`).
+- Configured the `weather_db` database.
+- Troubleshot the PostgreSQL connectivity issue between Docker-based Airflow and local PostgreSQL.
+
+### ETL Pipeline
+
+- Extract: Fetch weather data from Open-Meteo API.
+- Transform: Clean and process weather data using Python.
+- Load: Store processed weather data in PostgreSQL.
+
+### Workflow Orchestration
+
+Apache Airflow is used to orchestrate and monitor the ETL tasks.
+
